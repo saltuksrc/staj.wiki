@@ -2,7 +2,14 @@ Design
 
 
 Sorun:
+ Street Workout adlı spor dalındaki sporcuların
+- antrenman kayıtlarını tutmakta güçlük çekmesi
+- antrenman sonrası gelişim resimlerinin birbirine karışması
+- yapılan antrenman kayıtlarının birbirine karışması.
+- ileriye dönük antrenman programları oluşturmaları
+- antrenman esnasında motive edici müzik dinleme istekleri.
 
-COzum:
+Çözüm:
+
 
 
